@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SOLID – Solidaritas RPL D</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" id="bg"><i></i><i></i></div>
+
+<header>
+  <div class="logos">
+    <label class="logo" title="Klik untuk ganti logo sekolah"><input type="file" accept="image/*" data-logo="sch"><img src="img/logo-sekolah.png" alt="Logo SMK RK Bintang Timur"></label>
+    <div class="sep"></div>
+    <label class="logo" title="Klik untuk ganti logo kelas"><input type="file" accept="image/*" data-logo="cls"><img src="img/logo-solid.png" alt="Logo kelas SOLID"></label>
+    <span>SOLID</span>
+  </div>
+  <nav><a href="#beranda">Beranda</a><a href="#info">Info</a><a href="#solid">Apa itu SOLID</a><a href="#struktur">Struktur</a><a href="#galeri">Galeri</a><a href="#game">Game</a></nav>
+</header>
+
+<section class="hero" id="beranda">
+  <div class="tag">SMK RK Bintang Timur · Kelas RPL D</div>
+  <h1 aria-label="SOLID"><span>S</span><span>O</span><span>L</span><span>I</span><span>D</span></h1>
+  <p>Solidaritas RPL D — kelas kecil yang ngoding bareng, jatuh bareng, dan bangkit bareng.</p>
+  <a class="btn" href="#info">Kenali Kami</a>
+</section>
+
+<section id="info" class="rv">
+  <h2>Tentang Kelas</h2>
+  <p class="sub">SOLID adalah singkatan dari <b>Solidaritas RPL D</b>. Kami siswa Rekayasa Perangkat Lunak yang percaya bahwa kode yang bagus lahir dari tim yang kompak.</p>
+  <div class="grid">
+    <div class="card"><b>01</b><h3>Kompak</h3><p>Tugas berat terasa ringan kalau dikerjakan bersama.</p></div>
+    <div class="card"><b>02</b><h3>Kreatif</h3><p>Dari web, aplikasi, sampai ide gila yang kami coba bareng.</p></div>
+    <div class="card"><b>03</b><h3>Saling Bantu</h3><p>Tidak ada yang tertinggal. Yang bisa mengajari yang belum.</p></div>
+    <div class="card"><b>04</b><h3>Bertumbuh</h3><p>Setiap error adalah pelajaran baru untuk naik level.</p></div>
+  </div>
+  <div class="stats"><div data-n="1">0<small>Wali kelas</small></div><div data-n="4">0<small>Pengurus inti</small></div><div data-n="5">0<small>Prinsip SOLID</small></div><div data-n="32">0<small>Siswa</small></div></div>
+</section>
+
+<section id="solid" class="rv">
+  <h2>Apa itu SOLID?</h2>
+  <p class="sub">Selain nama kelas kami, SOLID juga lima prinsip desain perangkat lunak agar kode rapi, mudah dirawat, dan gampang dikembangkan.</p>
+  <div class="grid">
+    <div class="card"><b>S</b><h3>Single Responsibility</h3><p>Satu kelas atau fungsi hanya punya satu tugas dan satu alasan untuk berubah.</p></div>
+    <div class="card"><b>O</b><h3>Open/Closed</h3><p>Terbuka untuk ditambah fiturnya, tertutup untuk diubah kode lamanya.</p></div>
+    <div class="card"><b>L</b><h3>Liskov Substitution</h3><p>Kelas turunan harus bisa menggantikan kelas induknya tanpa merusak program.</p></div>
+    <div class="card"><b>I</b><h3>Interface Segregation</h3><p>Lebih baik banyak interface kecil yang spesifik daripada satu interface besar.</p></div>
+    <div class="card"><b>D</b><h3>Dependency Inversion</h3><p>Bergantunglah pada abstraksi, bukan pada implementasi yang konkret.</p></div>
+  </div>
+</section>
+
+<section id="struktur" class="rv">
+  <h2>Struktur Kelas</h2>
+  <p class="sub">Klik lingkaran foto untuk mengganti dengan foto asli.</p>
+  <div class="person wali"><label><input type="file" accept="image/*" class="up"><div class="av" style="background-image:url(img/wali-kelas.jpg)"></div></label><small>Wali Kelas</small><h3>Yansen Sitanggang</h3></div>
+  <div class="people">
+    <div class="person"><label><input type="file" accept="image/*" class="up"><div class="av" style="background-image:url(img/ketua.jpg)"></div></label><small>Ketua</small><h3>Valentino</h3></div>
+    <div class="person"><label><input type="file" accept="image/*" class="up"><div class="av">L</div></label><small>Wakil Ketua</small><h3>Levy</h3></div>
+    <div class="person"><label><input type="file" accept="image/*" class="up"><div class="av" style="background-image:url(img/sekretaris.jpg)"></div></label><small>Sekretaris</small><h3>Aloysius</h3></div>
+    <div class="person"><label><input type="file" accept="image/*" class="up"><div class="av" style="background-image:url(img/bendahara.jpg)"></div></label><small>Bendahara</small><h3>Veheskiell</h3></div>
+  </div>
+  <h2 style="margin-top:50px;font-size:1.5rem">Anggota Kelas</h2><br>
+  <div class="members" id="members"></div>
+</section>
+
+<section id="galeri" class="rv">
+  <h2>Galeri Kenangan</h2>
+  <p class="sub">Tambahkan foto kelas kalian di sini.</p>
+  <div class="gal" id="gal"></div>
+  <label class="btn" style="animation:none">+ Tambah Foto<input type="file" id="addPh" accept="image/*" multiple></label>
+</section>
+
+<section id="game" class="rv">
+  <h2>Game: Cocokkan SOLID</h2>
+  <p class="sub">Temukan pasangan kartu yang sama. Semakin sedikit langkah, semakin hebat!</p>
+  <div>Langkah: <b id="mv">0</b> · Pasangan: <b id="pr">0</b>/6</div>
+  <div id="game"></div>
+  <button class="btn" style="animation:none;margin-top:0" id="rs">Main Lagi</button>
+</section>
+
+<footer><b>SOLID · Solidaritas RPL D</b><br>SMK RK Bintang Timur &copy; 2026 — dibuat dengan kompak oleh kami semua.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
